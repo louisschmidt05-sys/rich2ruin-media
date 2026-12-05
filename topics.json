@@ -253,19 +253,25 @@
    "title": "Herstatt Bank collapse (1974)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "31_herstatt_v3",
+   "date": "2026-12-21"
   },
   {
    "title": "Theranos and the conviction of Elizabeth Holmes (2022)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "32_theranos_v3",
+   "date": "2026-12-17"
   },
   {
    "title": "The Kreditanstalt collapse (Vienna, 1931)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "33_creditanstalt_v3",
+   "date": "2026-12-23"
   },
   {
    "title": "Bernard Cornfeld and Investors Overseas Services (1970)",
@@ -283,13 +289,17 @@
    "title": "The Asian financial crisis: Thailand's baht (1997)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "34_baht_v3",
+   "date": "2026-12-18"
   },
   {
    "title": "Barlow Clowes investment fraud (UK, 1988)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "35_barlowclowes_v3",
+   "date": "2026-12-22"
   },
   {
    "title": "The Poseidon nickel bubble (Australia, 1969-1970)",
@@ -341,6 +351,42 @@
   },
   {
    "title": "Raj Rajaratnam and the Galleon insider trading case (2011)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "WorldCom and the conviction of Bernard Ebbers (2002-2005)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Iceland's three big banks collapse (2008)",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "BCCI shut down by regulators (1991)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Argentina's corralito and default (2001)",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "The Dutch East India Company dissolved (1799)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Martin Frankel's insurance fraud (1999, convicted 2002)",
    "format": "THE SCAM",
    "style": "v3",
    "status": "backlog"
