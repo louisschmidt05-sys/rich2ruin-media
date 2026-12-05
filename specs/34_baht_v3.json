@@ -1,0 +1,437 @@
+{
+ "id": "34_baht_v3",
+ "style": "v3",
+ "format": "THE CRASH",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "Thai stocks lost over 75%. The baht lost 56%.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_143645.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "THAI STOCKS: OVER -75%",
+        "style": "red",
+        "y": 760,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       },
+       {
+        "text": "THE BAHT: -56%",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_33805.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_381015.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "THAILAND, 1997",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_211998.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "75%.",
+    "56%."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Thai stocks lost over seventy-five percent. The baht lost fifty-six percent."
+  },
+  {
+   "text": "Before 1997, Asia's tigers grew up to 10% a year.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_113775.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "GROWTH: OFTEN NEAR 10% A YEAR",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 56,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_206315.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_123149.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_29021.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "10%"
+   ],
+   "say": "Before nineteen ninety-seven, Asia's tigers grew up to ten percent a year."
+  },
+  {
+   "text": "Foreign money floods in. Thailand burns reserves defending the baht.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_59269.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FOREIGN INFLOWS",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       },
+       {
+        "text": "$40.5B → $93B (1994–96)",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_30450.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_5438.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "RESERVES DRAINED",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_245355.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "reserves"
+   ]
+  },
+  {
+   "text": "July 2, 1997: Thailand lets the baht go.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_30949.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 2, 1997",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       },
+       {
+        "text": "THE BAHT FLOATS",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_31787.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_86350.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_30001.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "go."
+   ],
+   "say": "July second, nineteen ninety-seven: Thailand lets the baht go."
+  },
+  {
+   "text": "By January, the baht has lost 56%.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_30945.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "-56% VS THE DOLLAR",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3
+    },
+    {
+     "type": "board",
+     "bg": "images/34_baht/pixabay_30951.mp4",
+     "items": [
+      {
+       "text": "BAHT VALUE (JULY 1997 = 100)",
+       "style": "white",
+       "y": 400,
+       "at": 0.0,
+       "size": 44,
+       "x": 540
+      },
+      {
+       "text": "JULY 1997 → JAN 1998",
+       "style": "yellow",
+       "y": 490,
+       "at": 0.2,
+       "size": 44,
+       "x": 540
+      }
+     ],
+     "points": [
+      100,
+      44
+     ],
+     "show_from": 0,
+     "show_to": 1,
+     "red_from": 0,
+     "labels": {
+      "0": "100",
+      "1": "44"
+     },
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_338956.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "56%."
+   ],
+   "say": "By January, the baht has lost fifty-six percent."
+  },
+  {
+   "text": "Contagion: Indonesia's rupiah loses 81%. Korea nears default.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_163786.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "INDONESIA: RUPIAH -81%",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_90716.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_23258.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SOUTH KOREA: NEAR DEFAULT",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_114731.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MALAYSIA: RINGGIT -46%",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "81%."
+   ],
+   "say": "Contagion: Indonesia's rupiah loses eighty-one percent. Korea nears default."
+  },
+  {
+   "text": "The twist? The rescue loans topped $100 billion.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_337459.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "INTERNATIONAL RESCUE LOANS",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       },
+       {
+        "text": "> $100 BILLION",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_21118.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_279955.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/34_baht/pixabay_163784.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "$100 billion."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? The rescue loans topped a hundred billion dollars."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next crash.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

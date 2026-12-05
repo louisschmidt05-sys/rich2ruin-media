@@ -1,0 +1,457 @@
+{
+ "id": "31_herstatt_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "470 million marks lost. Its capital: just 44 million.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_15413.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DM 470 MILLION LOST",
+        "style": "red",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "CAPITAL: DM 44 MILLION",
+        "style": "white",
+        "y": 890,
+        "at": 0.3,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_31577.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "> 10× ITS CAPITAL",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_308080.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_36990.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "470 million",
+    "44 million."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Four hundred seventy million marks lost. Its capital: just forty-four million."
+  },
+  {
+   "text": "Bankhaus Herstatt, Cologne: Germany's 35th-largest bank.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_107772.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BANKHAUS HERSTATT",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       },
+       {
+        "text": "COLOGNE, GERMANY",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_36991.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_8820.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "35TH-LARGEST BANK",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_8819.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "35th-largest"
+   ],
+   "say": "Bankhaus Herstatt, Cologne: Germany's thirty-fifth largest bank."
+  },
+  {
+   "text": "Its traders bet on the dollar, and guess wrong.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_46922.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BETS ON THE DOLLAR",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_204306.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_151868.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1973–1974",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "wrong."
+   ]
+  },
+  {
+   "text": "June 26, 1974: regulators shut it down at 4:30 p.m.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_312087.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JUNE 26, 1974",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       },
+       {
+        "text": "LICENCE WITHDRAWN",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_7998.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "16:30 IN GERMANY",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_3965.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_333339.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "4:30"
+   ],
+   "say": "June twenty-sixth, nineteen seventy-four: regulators shut it down at four thirty p.m."
+  },
+  {
+   "text": "In New York, it's 10:30 a.m. Banks already paid in marks.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_30978.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NEW YORK: 10:30 A.M.",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_272517.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_39249.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MARKS ALREADY PAID",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_257351.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "10:30"
+   ],
+   "say": "In New York, it's ten thirty a.m. Banks already paid in marks."
+  },
+  {
+   "text": "The dollars they were owed never arrive.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_231177.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DOLLARS NEVER DELIVERED",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/31_herstatt/pixabay_74388.mp4",
+     "items": [
+      {
+       "text": "BANKS PAY MARKS IN FRANKFURT",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "HERSTATT IS CLOSED",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "DOLLARS DUE IN NEW YORK: NONE",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_219130.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "never"
+   ]
+  },
+  {
+   "text": "The twist? Bankers still call it 'Herstatt risk'.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_42489.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "\"HERSTATT RISK\"",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_219131.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NEXT: THE BASEL COMMITTEE",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/31_herstatt/pixabay_7549.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "'Herstatt risk'."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ]
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

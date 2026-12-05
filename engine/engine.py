@@ -1064,10 +1064,13 @@ class Reel:
         shots = ln.get("shots")
         if not shots:
             return ln["scene"], t - a, self.timing["lines"][i]["end"] - a, (i, 0)
-        n = len(shots)
-        seg = (b - a) / n
-        j = min(n - 1, int((t - a) / seg))
-        return shots[j], t - a - j * seg, seg, (i, j)
+        # optional per-shot weight "w" (default 1): a board can hold the screen longer than a b-roll cut
+        ws = [float(s.get("w", 1)) for s in shots]
+        unit = (b - a) / sum(ws)
+        x, j = a, 0
+        while j < len(shots) - 1 and t >= x + ws[j] * unit:
+            x += ws[j] * unit; j += 1
+        return shots[j], t - x, ws[j] * unit, (i, j)
 
     def headline(self, img, t):
         hl = self.spec.get("headline")
