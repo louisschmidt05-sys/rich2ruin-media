@@ -1,406 +1,364 @@
 {
  "queries": [
   {
-   "q": "tokyo night",
+   "q": "cologne",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "tokyo skyline",
+   "q": "frankfurt skyline",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "shinjuku street",
+   "q": "new york skyline",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "stock market screen",
+   "q": "wall street",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "japanese yen",
+   "q": "dollar bills",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "golf course",
+   "q": "old telephone",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
+   "reel": "31_herstatt"
   },
   {
-   "q": "construction crane city",
+   "q": "clock ticking",
    "source": "pixabay",
    "max": 12,
-   "reel": "26_japan"
-  },
-  {
-   "q": "neon signs tokyo",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "26_japan"
-  },
-  {
-   "q": "empty office",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "26_japan"
-  },
-  {
-   "q": "rain city night",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "26_japan"
-  },
-  {
-   "q": "trading screens",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "stock ticker",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "la defense paris",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "paris night",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "office night computer",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "typing keyboard",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "euro banknotes",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "courthouse",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "server room lights",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "red chart",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "27_kerviel"
-  },
-  {
-   "q": "antigua beach",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
-  },
-  {
-   "q": "caribbean island aerial",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
-  },
-  {
-   "q": "luxury yacht",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
-  },
-  {
-   "q": "private jet",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
-  },
-  {
-   "q": "cricket stadium",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
-  },
-  {
-   "q": "houston skyline",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "28_stanford"
+   "reel": "31_herstatt"
   },
   {
    "q": "bank vault",
    "source": "pixabay",
    "max": 12,
-   "reel": "28_stanford"
+   "reel": "31_herstatt"
   },
   {
-   "q": "handcuffs",
+   "q": "stock exchange",
    "source": "pixabay",
    "max": 12,
-   "reel": "28_stanford"
+   "reel": "31_herstatt"
+  },
+  {
+   "q": "rain window night",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "31_herstatt"
+  },
+  {
+   "q": "Herstatt Bank",
+   "type": "image",
+   "max": 15,
+   "reel": "31_herstatt"
+  },
+  {
+   "q": "Deutsche Mark 1970s banknote",
+   "type": "image",
+   "max": 15,
+   "reel": "31_herstatt"
+  },
+  {
+   "q": "K\u00f6ln 1974",
+   "type": "image",
+   "max": 15,
+   "reel": "31_herstatt"
+  },
+  {
+   "q": "blood test",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "laboratory",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "test tubes",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "blood sample",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "silicon valley",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "palo alto",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
+  },
+  {
+   "q": "courthouse",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "32_theranos"
   },
   {
    "q": "gavel",
    "source": "pixabay",
    "max": 12,
-   "reel": "28_stanford"
+   "reel": "32_theranos"
   },
   {
-   "q": "palm trees",
+   "q": "startup office",
    "source": "pixabay",
    "max": 12,
-   "reel": "28_stanford"
+   "reel": "32_theranos"
   },
   {
-   "q": "newcastle upon tyne",
+   "q": "microscope",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "32_theranos"
   },
   {
-   "q": "london bank",
+   "q": "needle syringe",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "32_theranos"
   },
   {
-   "q": "people queue",
+   "q": "vienna",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "british pounds",
+   "q": "vienna old town",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "houses aerial england",
+   "q": "vienna night",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "bank of england",
+   "q": "gold bars",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "london rain street",
+   "q": "old bank",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "house keys",
+   "q": "coins falling",
    "source": "pixabay",
    "max": 12,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "for sale sign house",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "29_northernrock"
-  },
-  {
-   "q": "atm cash",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "29_northernrock"
-  },
-  {
-   "q": "florence aerial",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "florence cathedral",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "ponte vecchio",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "candle light",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "gold coins old",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "quill writing",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "old book pages",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "tuscany countryside",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "fire flames night",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "medieval castle",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "30_medici"
-  },
-  {
-   "q": "Tokyo 1980s",
+   "q": "Creditanstalt",
    "type": "image",
    "max": 15,
-   "reel": "26_japan"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Imperial Palace Tokyo",
+   "q": "Credit-Anstalt Wien",
    "type": "image",
    "max": 15,
-   "reel": "26_japan"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Tokyo Stock Exchange",
+   "q": "Bankenkrise 1931",
    "type": "image",
    "max": 15,
-   "reel": "26_japan"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "La Défense Paris",
+   "q": "Am Hof Wien 1930",
    "type": "image",
    "max": 15,
-   "reel": "27_kerviel"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "St. John's Antigua",
+   "q": "Schilling 1930",
    "type": "image",
    "max": 15,
-   "reel": "28_stanford"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Bank of England building",
+   "q": "Darmst\u00e4dter und Nationalbank",
    "type": "image",
    "max": 15,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Newcastle Tyne bridge",
+   "q": "Louis Rothschild",
    "type": "image",
    "max": 15,
-   "reel": "29_northernrock"
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Giovanni di Bicci de' Medici",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "depression 1931",
+   "source": "archive",
+   "max": 10,
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Lorenzo de' Medici portrait",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "bank run depression",
+   "source": "archive",
+   "max": 10,
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Edward IV of England portrait",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "Europe 1930s",
+   "source": "archive",
+   "max": 10,
+   "reel": "33_creditanstalt"
   },
   {
-   "q": "Charles the Bold portrait",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "bangkok",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Charles VIII entry into Florence",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "bangkok skyline",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Florin Florence gold coin",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "thai baht",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Palazzo Medici Riccardi",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "jakarta",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Pazzi conspiracy",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "seoul",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Cosimo de' Medici Pontormo",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "kuala lumpur",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
   },
   {
-   "q": "Carta della catena Florence",
-   "type": "image",
-   "max": 15,
-   "reel": "30_medici"
+   "q": "stock market red",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
+  },
+  {
+   "q": "currency exchange",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
+  },
+  {
+   "q": "construction crane",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
+  },
+  {
+   "q": "traffic bangkok",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "34_baht"
+  },
+  {
+   "q": "london city",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "london rain",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "yacht",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "private jet",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "gibraltar",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "houses of parliament",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "pound sterling",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "elderly couple",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "typewriter",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
+  },
+  {
+   "q": "money counting",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "35_barlowclowes"
   }
  ]
 }
