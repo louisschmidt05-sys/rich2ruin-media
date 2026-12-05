@@ -1,7 +1,22 @@
-kept 679 images
+kept 814 images
 SKIPPED Verzameling_van_een_meenigte_tulipaanen_p15.png -> licence not public domain: CC BY-SA 4.0
 SKIPPED Ca'_Rezzonico_-_Canal_Grande_da_Palazzo_Balbi_a_Rialto_C.1722_-_Canaletto.jpg -> licence not public domain: CC BY-SA 4.0
 SKIPPED York_&_North_Midland_Railway_Company_opened_the_York_to_Scarborough_line_7th_July_1845.jpg -> licence not public domain: CC BY-SA 4.0
 SKIPPED WhatIsMoney -> error: ValueError: collection not trusted: ['avgeeks', 'ephemera']
 SKIPPED what_makes_us_tick -> error: ValueError: collection not trusted: ['more_animation', 'animationandcartoons']
 SKIPPED 344897 -> error: HTTPError: 404 Client Error: Not Found for url: https://pixabay.com/api/videos/?key=58385940-f8bec4bdafaedb3ce60101b18&id=344897
+SKIPPED Giuseppe Bezzuoli - Entry of Charles VIII into Florence - WGA2144.jpg -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AGiuseppe+Bezzuoli+-+Entry+of+Charles+VIII+into+Florence+-+WGA2144.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED Lucantonio degli Uberti ? - Die große Ansicht von Florenz (Der "Kettenplan").jpg -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ALucantonio+degli+Uberti+%3F+-+Die+gro%C3%9Fe+Ansicht+von+Florenz+%28Der+%22Kettenplan%22%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED Pontormo - Ritratto di Cosimo il Vecchio - Google Art Project.jpg -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APontormo+-+Ritratto+di+Cosimo+il+Vecchio+-+Google+Art+Project.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED To Commemorate the Pazzi Conspiracy, 1478 MET 55343.jpg -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATo+Commemorate+the+Pazzi+Conspiracy%2C+1478+MET+55343.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED Rivers & Caxton Presenting book to Edward IV.JPG -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ARivers+%26+Caxton+Presenting+book+to+Edward+IV.JPG&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED Conrad Ermisch - Pazzi conspiracy in 1478.jpg -> error: HTTPError: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AConrad+Ermisch+-+Pazzi+conspiracy+in+1478.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=2400
+SKIPPED Ehemalige Gebäude der Herstatt-Bank (4975-77).jpg -> licence not public domain: CC BY-SA 4.0
+SKIPPED Koeln ehem Bankhaus Herstatt GS.JPG -> licence not public domain: CC BY-SA 3.0
+SKIPPED Köln - Herstatt-Bank Hohe Pforte 25-27 Ecke Sternengasse 1782-1888.jpg -> licence not public domain: CC BY-SA 4.0
+SKIPPED Köln- Hohe Straße bei Nacht - LABW - Staatsarchiv Freiburg W 134 Nr. 063697e.jpg -> licence not public domain: CC BY 4.0
+SKIPPED Köln- Hohe Straße bei Nacht - LABW - Staatsarchiv Freiburg W 134 Nr. 063697g.jpg -> licence not public domain: CC BY 4.0
+SKIPPED Bundesarchiv Bild 102-12023, Berlin, Bankenkrach, Andrang bei der Sparkasse.jpg -> licence not public domain: CC BY-SA 3.0 de
+SKIPPED 2 Schilling 1930 Vogelweide vorne.jpg -> licence not public domain: CC BY-SA 4.0
+SKIPPED Schilling 1930 -3.jpg -> licence not public domain: CC BY-SA 4.0
+SKIPPED Bundesarchiv Bild 183-H28568, Berlin, Behrenstraße, Danat-Bank.jpg -> licence not public domain: CC BY-SA 3.0 de
