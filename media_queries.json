@@ -1,334 +1,196 @@
 {
  "queries": [
   {
-   "q": "freight train",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "old locomotive",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "railroad tracks",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "train station",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "railway yard",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "philadelphia",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "new york grand central",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "newspaper printing",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "abandoned railway",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "stock market board",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "nickel",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "australian outback",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "mining drill",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "open pit mine",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "red desert",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "gold rush",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "stock ticker",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "sydney",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "rocks minerals",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "dust storm",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
-  },
-  {
-   "q": "carpet cleaning",
+   "q": "rug",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "vacuum cleaner",
+   "q": "mopping floor",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "garage",
+   "q": "flooded room",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "teenager phone",
+   "q": "fire damage",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "office 1980s",
+   "q": "insurance claim",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "courtroom",
+   "q": "signing document",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "handcuffs",
+   "q": "rubber stamp",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "mailbox",
+   "q": "construction site building",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "los angeles",
+   "q": "phone ringing old",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "money cash",
+   "q": "stock exchange trading",
    "source": "pixabay",
    "max": 12,
    "reel": "38_zzzzbest"
   },
   {
-   "q": "silicon valley",
+   "q": "outback road",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "smartphone typing",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "startup office",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "bank",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "server room",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "san francisco",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "bonds interest rate",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "queue people bank",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "laptop code",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "notification phone",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
-  },
-  {
-   "q": "chicago skyline",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "chicago river",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "oil rig",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "oklahoma oil",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "bank building",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "teletype",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "federal reserve",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "bank vault",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "skyscraper night",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "money counting",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
-  },
-  {
-   "q": "Penn Central",
-   "type": "image",
-   "max": 15,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "Penn Central locomotive 1970",
-   "type": "image",
-   "max": 15,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "railroad",
-   "source": "archive",
-   "max": 10,
-   "reel": "36_penncentral"
-  },
-  {
-   "q": "Continental Illinois Bank Chicago",
-   "type": "image",
-   "max": 15,
-   "reel": "40_continental"
-  },
-  {
-   "q": "Windarra nickel",
-   "type": "image",
-   "max": 10,
    "reel": "37_poseidon"
+  },
+  {
+   "q": "pumping ore",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "metal ore",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "mining truck",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "drilling rig",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "nickel metal",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "ingot",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "empty town australia",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "37_poseidon"
+  },
+  {
+   "q": "empty office",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "atm",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "palo alto",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "stanford",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "bond certificate",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "tech startup team",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "bank closed",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "police tape",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "39_svb"
+  },
+  {
+   "q": "pumpjack",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
+  },
+  {
+   "q": "oil field",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
+  },
+  {
+   "q": "chicago train",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
+  },
+  {
+   "q": "newspaper headline",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
+  },
+  {
+   "q": "capitol building",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
+  },
+  {
+   "q": "congress",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "40_continental"
   }
  ]
 }
