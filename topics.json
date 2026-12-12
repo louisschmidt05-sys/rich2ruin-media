@@ -277,13 +277,16 @@
    "title": "Bernard Cornfeld and Investors Overseas Services (1970)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "rejected",
+   "reason": "2026-12-12: Cornfeld was acquitted (Geneva) and Vesco was never tried for the IOS looting; story rests on unproven allegations (EDITORIAL rule 4)."
   },
   {
    "title": "The Penn Central bankruptcy (1970)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "36_penncentral_v3",
+   "date": "2026-12-24"
   },
   {
    "title": "The Asian financial crisis: Thailand's baht (1997)",
@@ -305,19 +308,25 @@
    "title": "The Poseidon nickel bubble (Australia, 1969-1970)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "37_poseidon_v3",
+   "date": "2026-12-25"
   },
   {
    "title": "ZZZZ Best and the conviction of Barry Minkow (1987-1988)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "38_zzzzbest_v3",
+   "date": "2026-12-28"
   },
   {
    "title": "Continental Illinois: the bank 'too big to fail' (1984)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "40_continental_v3",
+   "date": "2026-12-29"
   },
   {
    "title": "The crash of the Union Générale (Paris, 1882)",
@@ -329,7 +338,9 @@
    "title": "Silicon Valley Bank collapse (2023)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "39_svb_v3",
+   "date": "2026-12-30"
   },
   {
    "title": "The Panic of 1837",
@@ -387,6 +398,48 @@
   },
   {
    "title": "Martin Frankel's insurance fraud (1999, convicted 2002)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Knight Capital loses $440 million in 45 minutes (2012)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Archegos Capital collapse and Bill Hwang's conviction (2021-2024)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "The 2010 Flash Crash",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Failure of the Bank of United States (New York, 1930)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Grant & Ward and the conviction of Ferdinand Ward (1884)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Zimbabwe's hyperinflation (2007-2009)",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Parmalat collapse and Calisto Tanzi's conviction (2003-2010)",
    "format": "THE SCAM",
    "style": "v3",
    "status": "backlog"
