@@ -1,0 +1,509 @@
+{
+ "id": "38_zzzzbest_v3",
+ "style": "v3",
+ "format": "THE SCAM",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "A $280 million company. Its biggest jobs never existed.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_308077.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "VALUED $280 MILLION",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       },
+       {
+        "text": "THE JOBS: FAKE",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_20269.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_87397.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ZZZZ BEST",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_50628.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$280 million",
+    "never existed."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "A two hundred eighty million dollar company. Its biggest jobs never existed."
+  },
+  {
+   "text": "Barry Minkow, 16, cleans carpets from his parents' garage.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_200276.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BARRY MINKOW, AGE 16",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       },
+       {
+        "text": "A GARAGE BUSINESS",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_34822.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "CARPET CLEANING",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_32864.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LOS ANGELES",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_156473.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "16,"
+   ],
+   "say": "Barry Minkow, sixteen, cleans carpets from his parents' garage."
+  },
+  {
+   "text": "His star business: insurance restoration jobs. 86% of revenue.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_20267.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "INSURANCE RESTORATION",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_10877.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "86% OF REVENUE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_42923.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_125974.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "86%"
+   ],
+   "say": "His star business: insurance restoration jobs. Eighty-six percent of revenue."
+  },
+  {
+   "text": "The jobs were fake, 'verified' by a fake company.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_212508.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FORGED DOCUMENTS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_9772.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "A FAKE \"APPRAISER\"",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_41211.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JOB SITES = MAILBOXES",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_349087.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "fake,"
+   ]
+  },
+  {
+   "text": "February 1987: $18 a share. Then a newspaper digs in.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_299527.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FEB 1987: $18 A SHARE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_29263.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_5398.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MAY 1987: L.A. TIMES STORY",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_312092.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$18"
+   ],
+   "say": "February nineteen eighty-seven: eighteen dollars a share. Then a newspaper digs in."
+  },
+  {
+   "text": "July 1987: he quits. Investors and lenders lose $100 million.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_20275.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 1987: HE RESIGNS",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       },
+       {
+        "text": "$100 MILLION LOST",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/38_zzzzbest/pixabay_1009.mp4",
+     "items": [
+      {
+       "text": "FAKE RESTORATION JOBS",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "FAKE PROFITS",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "$100M LOST BY INVESTORS & LENDERS",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_172891.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_20857.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "$100 million."
+   ],
+   "say": "July nineteen eighty-seven: he quits. Investors and lenders lose a hundred million dollars."
+  },
+  {
+   "text": "The twist? He was just 23 when he got 25 years.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_1985.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "AGE 23",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "25 YEARS IN PRISON",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_162047.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$26 MILLION RESTITUTION",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/32_theranos/pixabay_254922.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/38_zzzzbest/pixabay_53125.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "23",
+    "25 years."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? He was just twenty-three when he got twenty-five years."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next scam.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

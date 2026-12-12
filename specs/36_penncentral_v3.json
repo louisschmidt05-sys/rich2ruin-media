@@ -1,0 +1,486 @@
+{
+ "id": "36_penncentral_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "Nearly $7 billion in assets. America's biggest bankruptcy yet.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central (ex-New Haven) U25B 2678 at Maybrook, N.Y. on June 21, 1970 (254715.jpg",
+     "credit": "Maybrook, N.Y., 21 June 1970 · Roger Puta photograph · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NEARLY $7 BILLION",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "BANKRUPT",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_132508.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BIGGEST US BANKRUPTCY YET",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_50458.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/PC 6142 (SD45) passing Berwyn, PA station on August 16, 1970 (22492073972).jpg",
+     "credit": "Berwyn, PA, August 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    }
+   ],
+   "hl": [
+    "$7 billion",
+    "biggest"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Nearly seven billion dollars in assets. America's biggest bankruptcy yet."
+  },
+  {
+   "text": "1968: the Pennsylvania and New York Central railroads merge.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central at Grand Central.png",
+     "credit": "Penn Central flag at Grand Central, 1968 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1968",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "TWO GIANTS MERGE",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Map of a merged Penn Central.png",
+     "credit": "Map of the merged Penn Central, 1966 · public domain",
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_138271.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "PENNSYLVANIA + NEW YORK CENTRAL",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 52,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central E8A 4036 with Empire Service train 71 arriving at Albany-Rensselaer.jpg",
+     "credit": "Albany, February 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    }
+   ],
+   "hl": [
+    "1968:"
+   ],
+   "say": "Nineteen sixty-eight: the Pennsylvania and New York Central railroads merge."
+  },
+  {
+   "text": "Penn Central: the sixth-largest company in America.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_120547.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "PENN CENTRAL",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "6TH-LARGEST US FIRM",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central GG-1 at Orangeville Roundhouse, Baltimore, MD on August 9, 1970 (25.jpg",
+     "credit": "Baltimore, August 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_15953.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "20,000+ MILES OF TRACK",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_191870.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "sixth-largest"
+   ]
+  },
+  {
+   "text": "In 1969 alone, the railroad loses $182 million.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_112484.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1969 LOSS: $182 MILLION",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 68,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central 4071 in Chatham Yard, April 1970 (27108376750).jpg",
+     "credit": "Chatham yard, April 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_166289.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_90789.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$182 million"
+   ],
+   "say": "In nineteen sixty-nine alone, the railroad loses a hundred eighty-two million dollars."
+  },
+  {
+   "text": "Washington offers a $200 million loan guarantee, then backs out.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_1044.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$200M LOAN GUARANTEE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 68,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_5398.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "OFFER WITHDRAWN",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Penn Central SW1 8441 Indianapolis, IN on March 4, 1970 (25496465990).jpg",
+     "credit": "Indianapolis, March 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_219132.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$200 million"
+   ],
+   "say": "Washington offers a two hundred million dollar loan guarantee, then backs out."
+  },
+  {
+   "text": "June 21, 1970: Penn Central files for bankruptcy.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_133241.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JUNE 21, 1970",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "BANKRUPT",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/36_penncentral/pixabay_48539.mp4",
+     "items": [
+      {
+       "text": "PENN CENTRAL CAN'T PAY",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "$87M OF SHORT-TERM IOUs DEFAULT",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "THE IOU MARKET FREEZES",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/View of Penn Central Oragneville roundhouse Baltimore, MD August 9, 1970 (218827.jpg",
+     "credit": "Baltimore roundhouse, August 1970 · Roger Puta photograph · public domain",
+     "grain": true
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "bankruptcy."
+   ],
+   "say": "June twenty-first, nineteen seventy: Penn Central files for bankruptcy."
+  },
+  {
+   "text": "The twist? Its unpaid IOUs threatened Goldman Sachs itself.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_173613.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$87 MILLION UNPAID",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_33805.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "GOLDMAN SACHS AT RISK",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "img": "images/36_penncentral/Judge John P. Fullam reviewing the Penn Central case.png",
+     "credit": "Judge John P. Fullam reviews the case, 1973 · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/36_penncentral/pixabay_86573.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1976: TAKEN OVER BY CONRAIL",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 56,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "Goldman Sachs"
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ]
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

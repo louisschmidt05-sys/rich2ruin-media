@@ -1,0 +1,483 @@
+{
+ "id": "39_svb_v3",
+ "style": "v3",
+ "format": "THE CRASH",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "$42 billion pulled out in one day. The bank was gone the next.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_304045.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$42 BILLION OUT IN 1 DAY",
+        "style": "red",
+        "y": 760,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       },
+       {
+        "text": "GONE THE NEXT DAY",
+        "style": "white",
+        "y": 890,
+        "at": 0.3,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_18392.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SILICON VALLEY BANK",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 68,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_9490.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_33805.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$42 billion",
+    "gone"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Forty-two billion dollars pulled out in one day. The bank was gone the next."
+  },
+  {
+   "text": "Silicon Valley Bank: $209 billion, the startups' bank.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_171998.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$209 BILLION IN ASSETS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_262071.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "THE STARTUPS' BANK",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_23355.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_260580.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$209 billion,"
+   ],
+   "say": "Silicon Valley Bank: two hundred nine billion dollars, the startups' bank."
+  },
+  {
+   "text": "It parked deposits in long-term bonds. Then rates rose.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_41263.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DEPOSITS → LONG-TERM BONDS",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_31251.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "INTEREST RATES RISE",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_209838.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_240062.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "rates rose."
+   ]
+  },
+  {
+   "text": "March 2023: it sells bonds at a $1.8 billion loss.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_166289.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MARCH 2023",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "$1.8 BILLION LOSS",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_3133.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_268230.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BOND SALE AT A LOSS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_380334.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$1.8 billion"
+   ],
+   "say": "March twenty twenty-three: it sells bonds at a one point eight billion dollar loss."
+  },
+  {
+   "text": "Big investors warn startups to pull their money out.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_202987.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "\"PULL YOUR MONEY\"",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_47743.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_134872.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "A RUN BY SMARTPHONE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_36705.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "warn"
+   ]
+  },
+  {
+   "text": "March 10: regulators seize it. $100 billion more was leaving.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_150883.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MARCH 10, 2023",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       },
+       {
+        "text": "SEIZED",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/39_svb/pixabay_16401.mp4",
+     "items": [
+      {
+       "text": "BOND LOSS: $1.8 BILLION",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "MARCH 9: $42 BILLION OUT",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "MARCH 10: $100 BILLION MORE QUEUED",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_390146.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "seize",
+    "$100 billion"
+   ],
+   "say": "March tenth: regulators seize it. A hundred billion dollars more was leaving."
+  },
+  {
+   "text": "The twist? About 89% of deposits weren't insured. All were covered.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_120177.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "≈ 89% UNINSURED",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_30084.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ALL DEPOSITS GUARANTEED",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_178648.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FDIC COST: ≈ $20 BILLION",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/39_svb/pixabay_377885.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "89%",
+    "covered."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? About eighty-nine percent of deposits weren't insured. All were covered."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next crash.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

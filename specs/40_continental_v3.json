@@ -1,0 +1,454 @@
+{
+ "id": "40_continental_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "America's seventh-largest bank. Over $6 billion gone in one week.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_56836.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "7TH-LARGEST US BANK",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       },
+       {
+        "text": "$6 BILLION GONE IN A WEEK",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_132378.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_299575.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "CHICAGO, MAY 1984",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_109146.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "seventh-largest",
+    "$6 billion"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "America's seventh-largest bank. Over six billion dollars gone in one week."
+  },
+  {
+   "text": "Continental Illinois, Chicago: about $40 billion in assets.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_65306.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "CONTINENTAL ILLINOIS",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       },
+       {
+        "text": "≈ $40 BILLION ASSETS",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 68,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_175694.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_6782.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$40 billion"
+   ],
+   "say": "Continental Illinois, Chicago: about forty billion dollars in assets."
+  },
+  {
+   "text": "It buys $1 billion of oil loans from Oklahoma's Penn Square.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_220153.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$1 BILLION OF OIL LOANS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_43629.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FROM PENN SQUARE BANK",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_59139.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$1 billion"
+   ],
+   "say": "It buys a billion dollars of oil loans from Oklahoma's Penn Square."
+  },
+  {
+   "text": "1982: Penn Square fails. The oil loans go bad.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_166289.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1982: PENN SQUARE FAILS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_141606.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BAD OIL LOANS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_153460.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "fails."
+   ],
+   "say": "Nineteen eighty-two: Penn Square fails. The oil loans go bad."
+  },
+  {
+   "text": "May 1984: rumors spread. Big depositors pull their money.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_5398.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MAY 1984: RUMORS",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_172894.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DEPOSITORS PULL OUT",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_2241.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_251574.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "rumors"
+   ],
+   "say": "May nineteen eighty-four: rumors spread. Big depositors pull their money."
+  },
+  {
+   "text": "July 1984: the government takes 80% of the bank.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_33805.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 1984",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "FDIC TAKES 80%",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/40_continental/pixabay_30154.mp4",
+     "items": [
+      {
+       "text": "BAD OIL LOANS",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "> $6 BILLION WITHDRAWN IN A WEEK",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "FDIC OWNS 80% OF THE BANK",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_184784.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "80%"
+   ],
+   "say": "July nineteen eighty-four: the government takes eighty percent of the bank."
+  },
+  {
+   "text": "The twist? A congressman named it: 'too big to fail'.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_239278.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "\"TOO BIG TO FAIL\"",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 86,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_30511.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "REP. STEWART McKINNEY, 1984",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 54,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_166247.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1994: SOLD TO BANK OF AMERICA",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 54,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/40_continental/pixabay_11971.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "'too big to fail'."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ]
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}
