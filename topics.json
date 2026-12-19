@@ -332,7 +332,9 @@
    "title": "The crash of the Union Générale (Paris, 1882)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "41_uniongenerale_v3",
+   "date": "2027-01-06"
   },
   {
    "title": "Silicon Valley Bank collapse (2023)",
@@ -346,25 +348,33 @@
    "title": "The Panic of 1837",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "42_panic1837_v3",
+   "date": "2027-01-01"
   },
   {
    "title": "The Baring crisis of 1890",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "43_baring1890_v3",
+   "date": "2027-01-04"
   },
   {
    "title": "Equity Funding Corporation fraud (1973)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "44_equityfunding_v3",
+   "date": "2027-01-05"
   },
   {
    "title": "Raj Rajaratnam and the Galleon insider trading case (2011)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "45_rajaratnam_v3",
+   "date": "2026-12-31"
   },
   {
    "title": "WorldCom and the conviction of Bernard Ebbers (2002-2005)",
@@ -440,6 +450,30 @@
   },
   {
    "title": "Parmalat collapse and Calisto Tanzi's conviction (2003-2010)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Souk al-Manakh: Kuwait's unofficial stock market crash (1982)",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Washington Mutual: the biggest US bank failure (2008)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Tyco and the conviction of Dennis Kozlowski (2002-2005)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Lernout & Hauspie accounting fraud (founders convicted 2010)",
    "format": "THE SCAM",
    "style": "v3",
    "status": "backlog"
