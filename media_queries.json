@@ -1,406 +1,113 @@
 {
  "queries": [
   {
-   "q": "Bourse de Paris 1882",
+   "q": "Palais de la Bourse Paris",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "Union générale Bontoux",
+   "q": "Paris Stock Exchange 19th century",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "Palais Brongniart XIXe gravure",
+   "q": "Paul Eugène Bontoux",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "krach 1882 Bourse",
+   "q": "Bourse de Paris intérieur",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "Banque de France 1880 gravure",
+   "q": "agents de change corbeille",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "Paris 1880 photographie boulevard",
+   "q": "Paris 1882",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "paris old building",
-   "source": "pixabay",
-   "max": 12,
+   "q": "Lyon 1880 photographie",
+   "type": "image",
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "stock certificate",
-   "source": "pixabay",
-   "max": 12,
+   "q": "Banque de France hôtel de Toulouse",
+   "type": "image",
+   "max": 20,
    "reel": "41_uniongenerale"
   },
   {
-   "q": "old paper document",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "burning paper",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "gold coins falling",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "candle dark",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "old pocket watch",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "stairs columns",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "41_uniongenerale"
-  },
-  {
-   "q": "Panic of 1837",
+   "q": "Wall Street 1830s",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "42_panic1837"
   },
   {
-   "q": "Hard Times token 1837",
+   "q": "New York 1837 lithograph",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "42_panic1837"
   },
   {
-   "q": "1837 lithograph bank",
+   "q": "Andrew Jackson portrait",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "42_panic1837"
   },
   {
-   "q": "Specie Circular Andrew Jackson cartoon",
+   "q": "Martin Van Buren portrait",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "42_panic1837"
   },
   {
-   "q": "Martin Van Buren 1837 cartoon",
+   "q": "run on bank 19th century",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "42_panic1837"
   },
   {
-   "q": "shinplaster 1837 banknote",
+   "q": "Bank of England Threadneedle Street 19th century",
    "type": "image",
-   "max": 15,
-   "reel": "42_panic1837"
+   "max": 20,
+   "reel": "43_baring1890"
   },
   {
-   "q": "cotton field",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "cotton bales",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "silver coins",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "horse carriage",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "old bank vault door",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "empty field farm",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "old banknote",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "quill pen writing",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "42_panic1837"
-  },
-  {
-   "q": "Bank of England 1890",
+   "q": "Bishopsgate London 1890",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "43_baring1890"
   },
   {
-   "q": "Baring Brothers",
+   "q": "Royal Exchange London 1890",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "43_baring1890"
   },
   {
-   "q": "William Lidderdale",
+   "q": "Punch cartoon 1890 Barings",
    "type": "image",
-   "max": 15,
+   "max": 20,
    "reel": "43_baring1890"
   },
   {
-   "q": "Revolución del Parque 1890",
-   "type": "image",
-   "max": 15,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "Buenos Aires 1890",
-   "type": "image",
-   "max": 15,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "London City 1890 photograph",
-   "type": "image",
-   "max": 15,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "london city skyline",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "big ben clock",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "gold bars",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "sailing ship",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "buenos aires",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "old ledger",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "rainy london street",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "wax seal letter",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "43_baring1890"
-  },
-  {
-   "q": "computer 1970",
+   "q": "computer tape",
    "source": "archive",
    "max": 10,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "punch card",
-   "source": "archive",
-   "max": 10,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "insurance",
-   "source": "archive",
-   "max": 10,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "old computer tape",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "punch card",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "insurance policy",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "life insurance",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "typewriter",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "filing cabinet",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "stock ticker",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "office 1970s",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "shredding paper",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "magnifying glass document",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "44_equityfunding"
-  },
-  {
-   "q": "wiretap headphones",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "phone call recording",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "wall street",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "new york skyline night",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "courthouse",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "trading screen",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "fbi",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "prison bars",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "handcuffs",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "cassette tape recorder",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "stock market tablet",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
-  },
-  {
-   "q": "flip phone",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "45_rajaratnam"
+   "reel": "44_equityfunding",
+   "collection": "prelinger"
   }
  ]
 }
