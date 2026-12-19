@@ -1,0 +1,478 @@
+{
+ "id": "45_rajaratnam_v3",
+ "style": "v3",
+ "format": "THE SCAM",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "Over $60 million from secret tips. Then the tapes played.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_107142.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$60M+ FROM SECRET TIPS",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       },
+       {
+        "text": "CAUGHT ON TAPE",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_287988.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_33219.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FBI WIRETAPS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_10866.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$60 million",
+    "tapes"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Over sixty million dollars from secret tips. Then the tapes played."
+  },
+  {
+   "text": "Raj Rajaratnam ran Galleon, a hedge fund worth billions.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_202824.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "GALLEON GROUP",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "BILLIONS MANAGED",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_307616.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_272511.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NEW YORK",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_366409.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "billions."
+   ]
+  },
+  {
+   "text": "Insiders fed him secrets before the news went public.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_202987.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "INSIDE TIPS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 88,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_191304.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_188102.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "TRADE BEFORE THE NEWS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_142363.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "secrets"
+   ]
+  },
+  {
+   "text": "But the FBI was listening. Wiretaps, a first for Wall Street.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_8576.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "COURT-APPROVED WIRETAPS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 64,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_118788.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_156078.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "A FIRST FOR INSIDER TRADING",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_238449.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "listening.",
+    "Wiretaps,"
+   ]
+  },
+  {
+   "text": "October 2009: the billionaire is arrested.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_336086.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "OCTOBER 2009",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "ARRESTED",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_10853.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_17257.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_7260.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "arrested."
+   ],
+   "say": "October two thousand nine: the billionaire is arrested."
+  },
+  {
+   "text": "May 2011: guilty on all 14 counts.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_72883.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "MAY 2011",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "GUILTY",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/45_rajaratnam/pixabay_33805.mp4",
+     "items": [
+      {
+       "text": "TIPS FROM INSIDERS",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "TRADES BEFORE THE NEWS",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "GUILTY ON 14 COUNTS",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_86347.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "guilty",
+    "14 counts."
+   ],
+   "say": "May twenty eleven: guilty on all fourteen counts."
+  },
+  {
+   "text": "The twist? 11 years: a record for insider trading.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_19799.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "11 YEARS IN PRISON",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_5438.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$10M FINE + $53.8M FORFEITED",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_308077.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LONGEST INSIDER-TRADING SENTENCE",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 52,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/45_rajaratnam/pixabay_88697.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "11 years:",
+    "record"
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? Eleven years: a record for insider trading."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next scam.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

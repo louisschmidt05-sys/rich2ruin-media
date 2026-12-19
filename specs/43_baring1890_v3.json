@@ -1,0 +1,557 @@
+{
+ "id": "43_baring1890_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "£15.7 million owed. Only £4 million of capital.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Barings circular letter of credit 1892.jpg",
+     "credit": "Baring Brothers letter of credit, 1892 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "OWED: £15.7 MILLION",
+        "style": "red",
+        "y": 760,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       },
+       {
+        "text": "CAPITAL: £4 MILLION",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_200245.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Entrance to Bishopsgate from Great St Helens, 1890 by Philip Norman.jpg",
+     "credit": "Bishopsgate, London, 1890 · Philip Norman · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LONDON, 1890",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_19742.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "£15.7 million",
+    "£4 million"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Fifteen point seven million pounds owed. Only four million of capital."
+  },
+  {
+   "text": "Barings: a London bank since 1762.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/43_baring1890/BaringBaringWall.jpg",
+     "credit": "Francis Baring (left) with John Baring and Charles Wall · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BARINGS",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       },
+       {
+        "text": "SINCE 1762",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_202370.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_18792.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_197658.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "128 YEARS OLD",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     },
+     "bw": true,
+     "grain": true
+    }
+   ],
+   "hl": [
+    "1762."
+   ],
+   "say": "Barings: a London bank since seventeen sixty-two."
+  },
+  {
+   "text": "It channels £140 million into Argentina in five years.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Archivo General de la Nación Argentina 1890 aprox Buenos Aires, Puerto de Buenos.jpg",
+     "credit": "Port of Buenos Aires, c. 1890 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "£140 MILLION",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       },
+       {
+        "text": "INTO ARGENTINA",
+        "style": "white",
+        "y": 890,
+        "at": 0.3,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Archivo General de la Nación Argentina 1890 aprox Buenos Aires, Desembarco.jpg",
+     "credit": "Buenos Aires, c. 1890 · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_111330.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1885 → 1890",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     },
+     "bw": true,
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Archivo General de la Nación Argentina 1890 aprox Buenos Aires, Plaza de mayo.jpg",
+     "credit": "Plaza de Mayo, Buenos Aires, c. 1890 · public domain",
+     "grain": true
+    }
+   ],
+   "hl": [
+    "£140 million"
+   ],
+   "say": "It channels a hundred forty million pounds into Argentina in five years."
+  },
+  {
+   "text": "Then Argentina falters. Barings is stuck with £8.3 million.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Archivo General de la Nación Argentina 1890 aprox Buenos Aires, casa de Gobierno.jpg",
+     "credit": "Casa Rosada, Buenos Aires, c. 1890 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ARGENTINA: GDP -11%",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Archivo General de la Nación Argentina 1890 aprox Buenos Aires, Recova Nueva.jpg",
+     "credit": "Buenos Aires, c. 1890 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "£8.3M STUCK AT BARINGS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_74678.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_311.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    }
+   ],
+   "hl": [
+    "£8.3 million"
+   ],
+   "say": "Then Argentina falters. Barings is stuck with eight point three million pounds."
+  },
+  {
+   "text": "November 1890: Barings faces bankruptcy.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_16160.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NOVEMBER 1890",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       },
+       {
+        "text": "BANKRUPTCY LOOMS",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     },
+     "bw": true,
+     "grain": true,
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/43_baring1890/pixabay_166289.mp4",
+     "items": [
+      {
+       "text": "ARGENTINA FALTERS",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "BARINGS CAN'T PAY £15.7M",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "ALL OF LONDON AT RISK",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "img": "images/43_baring1890/Borough station, 1890.jpg",
+     "credit": "Borough station, London, 1890 · public domain",
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_28236.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "bankruptcy."
+   ],
+   "say": "November eighteen ninety: Barings faces bankruptcy."
+  },
+  {
+   "text": "The Bank of England raises a £17.1 million rescue fund.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/43_baring1890/William lidderdale.jpg",
+     "credit": "William Lidderdale, c. 1891 · Walery · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BANK OF ENGLAND GOVERNOR",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "cy": 0.3
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_165407.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "£17.1 MILLION FUND",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_21472.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LONDON'S BANKS CHIP IN",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     },
+     "bw": true,
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_277099.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "+ £3M GOLD FROM FRANCE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "£17.1 million"
+   ],
+   "say": "The Bank of England raises a seventeen point one million pound rescue fund."
+  },
+  {
+   "text": "The twist? 105 years later, one trader sank Barings for good.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_204306.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1995: £827M LOST",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_5438.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ONE ROGUE TRADER",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 74,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_33805.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SOLD TO ING FOR £1",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 78,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/43_baring1890/pixabay_102852.mp4",
+     "credit": "Footage: Pixabay",
+     "bw": true,
+     "grain": true
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "105 years",
+    "one trader"
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? A hundred and five years later, one trader sank Barings for good."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}
