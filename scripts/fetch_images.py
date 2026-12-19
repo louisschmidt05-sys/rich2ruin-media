@@ -125,10 +125,18 @@ for item in spec["images"]:
   try:
     name = item["file"]
     key = f'{item["reel"]}/{name}'
-    r = requests.get(API, headers=UA, timeout=30, params={
-        "action": "query", "format": "json", "titles": f"File:{name}",
-        "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 2400})
+    if key in credits and os.path.exists(credits[key].get("path", "")):
+        ok += 1  # already fetched and licence-checked: don't hit the Commons API again (avoids HTTP 429)
+        continue
+    for attempt in range(4):
+        r = requests.get(API, headers=UA, timeout=30, params={
+            "action": "query", "format": "json", "titles": f"File:{name}",
+            "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 2400})
+        if r.status_code != 429:
+            break
+        time.sleep(15 * (attempt + 1))
     r.raise_for_status()
+    time.sleep(0.5)
     pages = r.json()["query"]["pages"]
     page = next(iter(pages.values()))
     if "imageinfo" not in page:
