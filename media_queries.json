@@ -1,196 +1,406 @@
 {
  "queries": [
   {
-   "q": "rug",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "Bourse de Paris 1882",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "mopping floor",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "Union générale Bontoux",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "flooded room",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "Palais Brongniart XIXe gravure",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "fire damage",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "krach 1882 Bourse",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "insurance claim",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "Banque de France 1880 gravure",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "signing document",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "38_zzzzbest"
+   "q": "Paris 1880 photographie boulevard",
+   "type": "image",
+   "max": 15,
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "rubber stamp",
+   "q": "paris old building",
    "source": "pixabay",
    "max": 12,
-   "reel": "38_zzzzbest"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "construction site building",
+   "q": "stock certificate",
    "source": "pixabay",
    "max": 12,
-   "reel": "38_zzzzbest"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "phone ringing old",
+   "q": "old paper document",
    "source": "pixabay",
    "max": 12,
-   "reel": "38_zzzzbest"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "stock exchange trading",
+   "q": "burning paper",
    "source": "pixabay",
    "max": 12,
-   "reel": "38_zzzzbest"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "outback road",
+   "q": "gold coins falling",
    "source": "pixabay",
    "max": 12,
-   "reel": "37_poseidon"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "pumping ore",
+   "q": "candle dark",
    "source": "pixabay",
    "max": 12,
-   "reel": "37_poseidon"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "metal ore",
+   "q": "old pocket watch",
    "source": "pixabay",
    "max": 12,
-   "reel": "37_poseidon"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "mining truck",
+   "q": "stairs columns",
    "source": "pixabay",
    "max": 12,
-   "reel": "37_poseidon"
+   "reel": "41_uniongenerale"
   },
   {
-   "q": "drilling rig",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
+   "q": "Panic of 1837",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "nickel metal",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
+   "q": "Hard Times token 1837",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "ingot",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
+   "q": "1837 lithograph bank",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "empty town australia",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "37_poseidon"
+   "q": "Specie Circular Andrew Jackson cartoon",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "empty office",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
+   "q": "Martin Van Buren 1837 cartoon",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "atm",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "39_svb"
+   "q": "shinplaster 1837 banknote",
+   "type": "image",
+   "max": 15,
+   "reel": "42_panic1837"
   },
   {
-   "q": "palo alto",
+   "q": "cotton field",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "stanford",
+   "q": "cotton bales",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "bond certificate",
+   "q": "silver coins",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "tech startup team",
+   "q": "horse carriage",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "bank closed",
+   "q": "old bank vault door",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "police tape",
+   "q": "empty field farm",
    "source": "pixabay",
    "max": 12,
-   "reel": "39_svb"
+   "reel": "42_panic1837"
   },
   {
-   "q": "pumpjack",
+   "q": "old banknote",
    "source": "pixabay",
    "max": 12,
-   "reel": "40_continental"
+   "reel": "42_panic1837"
   },
   {
-   "q": "oil field",
+   "q": "quill pen writing",
    "source": "pixabay",
    "max": 12,
-   "reel": "40_continental"
+   "reel": "42_panic1837"
   },
   {
-   "q": "chicago train",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
+   "q": "Bank of England 1890",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
   },
   {
-   "q": "newspaper headline",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
+   "q": "Baring Brothers",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
   },
   {
-   "q": "capitol building",
-   "source": "pixabay",
-   "max": 12,
-   "reel": "40_continental"
+   "q": "William Lidderdale",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
   },
   {
-   "q": "congress",
+   "q": "Revolución del Parque 1890",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "Buenos Aires 1890",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "London City 1890 photograph",
+   "type": "image",
+   "max": 15,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "london city skyline",
    "source": "pixabay",
    "max": 12,
-   "reel": "40_continental"
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "big ben clock",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "gold bars",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "sailing ship",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "buenos aires",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "old ledger",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "rainy london street",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "wax seal letter",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "43_baring1890"
+  },
+  {
+   "q": "computer 1970",
+   "source": "archive",
+   "max": 10,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "punch card",
+   "source": "archive",
+   "max": 10,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "insurance",
+   "source": "archive",
+   "max": 10,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "old computer tape",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "punch card",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "insurance policy",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "life insurance",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "typewriter",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "filing cabinet",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "stock ticker",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "office 1970s",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "shredding paper",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "magnifying glass document",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "44_equityfunding"
+  },
+  {
+   "q": "wiretap headphones",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "phone call recording",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "wall street",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "new york skyline night",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "courthouse",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "trading screen",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "fbi",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "prison bars",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "handcuffs",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "cassette tape recorder",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "stock market tablet",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
+  },
+  {
+   "q": "flip phone",
+   "source": "pixabay",
+   "max": 12,
+   "reel": "45_rajaratnam"
   }
  ]
 }
