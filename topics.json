@@ -380,31 +380,41 @@
    "title": "WorldCom and the conviction of Bernard Ebbers (2002-2005)",
    "format": "THE SCAM",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "46_worldcom_v3",
+   "date": "2027-01-07"
   },
   {
    "title": "Iceland's three big banks collapse (2008)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "47_iceland_v3",
+   "date": "2027-01-11"
   },
   {
    "title": "BCCI shut down by regulators (1991)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "48_bcci_v3",
+   "date": "2027-01-12"
   },
   {
    "title": "Argentina's corralito and default (2001)",
    "format": "THE CRASH",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "49_argentina_v3",
+   "date": "2027-01-13"
   },
   {
    "title": "The Dutch East India Company dissolved (1799)",
    "format": "RICH TO RUIN",
    "style": "v3",
-   "status": "backlog"
+   "status": "scheduled",
+   "id": "50_voc_v3",
+   "date": "2027-01-08"
   },
   {
    "title": "Martin Frankel's insurance fraud (1999, convicted 2002)",
@@ -475,6 +485,42 @@
   {
    "title": "Lernout & Hauspie accounting fraud (founders convicted 2010)",
    "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Drexel Burnham Lambert collapses after its guilty plea (1990)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Ivan Boesky's insider trading conviction (1986-1987)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Hungary's pengő hyperinflation, the worst ever recorded (1946)",
+   "format": "THE CRASH",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Tom Petters' $3.65 billion Ponzi scheme (convicted 2009)",
+   "format": "THE SCAM",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Crédit Lyonnais near-collapse and state rescue (1990s)",
+   "format": "RICH TO RUIN",
+   "style": "v3",
+   "status": "backlog"
+  },
+  {
+   "title": "Dubai World asks for a debt standstill (2009)",
+   "format": "THE CRASH",
    "style": "v3",
    "status": "backlog"
   }

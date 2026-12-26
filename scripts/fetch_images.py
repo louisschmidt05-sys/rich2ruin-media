@@ -185,6 +185,6 @@ for item in spec["images"]:
     skipped.append((item["file"], f"error: {type(e).__name__}: {e}"[:300]))
 
 json.dump(credits, open("credits.json", "w"), indent=1, ensure_ascii=False)
-report = [f"kept {ok} images"] + [f"SKIPPED {n} -> {why}" for n, why in skipped]
+report = [f"kept {ok} images"] + [f"SKIPPED {n} -> {re.sub(r'key=[^&\s]+', 'key=REDACTED', str(why))}" for n, why in skipped]
 print("\n".join(report))
 open("fetch_log.txt", "w").write("\n".join(report) + "\n")
