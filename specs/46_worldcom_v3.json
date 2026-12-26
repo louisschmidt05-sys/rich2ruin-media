@@ -1,0 +1,552 @@
+{
+ "id": "46_worldcom_v3",
+ "style": "v3",
+ "format": "THE SCAM",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "$64 a share. Three years later: 9 cents.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_46922.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$64 → 9¢",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 96,
+        "x": 540
+       },
+       {
+        "text": "WORLDCOM",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_204292.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_120177.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1999: $64 A SHARE",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_5438.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 2002: 9 CENTS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "$64",
+    "9 cents."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Sixty-four dollars a share. Three years later: nine cents."
+  },
+  {
+   "text": "WorldCom: a telecom giant with 60,000 employees.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_43511.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "WORLDCOM",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       },
+       {
+        "text": "60,000 EMPLOYEES",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_14906.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_371755.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "65 COUNTRIES",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_190319.mp4",
+     "credit": "Footage: Pixabay",
+     "offset": 3
+    }
+   ],
+   "hl": [
+    "60,000"
+   ],
+   "say": "WorldCom: a telecom giant with sixty thousand employees."
+  },
+  {
+   "text": "Its books hid an $11 billion accounting fraud.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_5441.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$11 BILLION",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_9788.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_293084.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ACCOUNTING FRAUD",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_10822.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "$11 billion"
+   ],
+   "say": "Its books hid an eleven billion dollar accounting fraud."
+  },
+  {
+   "text": "Billions in costs were hidden to fake profits.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_5619.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "COSTS HIDDEN",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_1046.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "board",
+     "bg": "images/46_worldcom/pixabay_33805.mp4",
+     "items": [
+      {
+       "text": "REAL COSTS",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "HIDDEN IN THE BOOKS",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "= FAKE PROFITS",
+       "style": "yellow",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_50625.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "fake profits."
+   ]
+  },
+  {
+   "text": "June 2002: an internal audit team finds it.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_242599.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JUNE 2002",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "INTERNAL AUDIT",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_377885.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_197208.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$3.8 BILLION FOUND FIRST",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_14900.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "internal audit"
+   ],
+   "say": "June two thousand two: an internal audit team finds it."
+  },
+  {
+   "text": "July 2002: bankrupt. $107 billion, a US record.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_245898.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 2002",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "BANKRUPT",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/46_worldcom/pixabay_166289.mp4",
+     "items": [
+      {
+       "text": "JUNE 25: $3.8B REVEALED",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "JULY 21: BANKRUPT",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "$107B OF ASSETS",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_266592.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_165790.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LARGEST US BANKRUPTCY (THEN)",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 54,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "bankrupt.",
+    "$107 billion,"
+   ],
+   "say": "July two thousand two: bankrupt. One hundred seven billion dollars, a US record."
+  },
+  {
+   "text": "The twist? CEO Bernie Ebbers got 25 years.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_1985.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "GUILTY: MARCH 2005",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 72,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_162047.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "25 YEARS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_254922.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FRAUD, CONSPIRACY, FALSE FILINGS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 50,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/46_worldcom/pixabay_314558.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "25 years."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? CEO Bernie Ebbers got twenty-five years."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next scam.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

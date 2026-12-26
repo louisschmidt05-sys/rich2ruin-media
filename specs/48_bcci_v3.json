@@ -1,0 +1,544 @@
+{
+ "id": "48_bcci_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "Over 70 countries. $20 billion. Shut in one day.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_132378.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$20B BANK · 70+ COUNTRIES",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 60,
+        "x": 540
+       },
+       {
+        "text": "SHUT IN ONE DAY",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_5194.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_21438.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BCCI",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_287386.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "70",
+    "$20 billion.",
+    "one day."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Over seventy countries. Twenty billion dollars. Shut in one day."
+  },
+  {
+   "text": "1972: BCCI opens. Registered in Luxembourg, run from London.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_131213.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1972",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       },
+       {
+        "text": "BCCI OPENS",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_78179.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LUXEMBOURG",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_29162.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LONDON",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_27023.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "1972:"
+   ],
+   "say": "Nineteen seventy-two: BCCI opens. Registered in Luxembourg, run from London."
+  },
+  {
+   "text": "It grows to over 400 offices worldwide.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_10854.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "400+ OFFICES",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_29760.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_134789.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_3473.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "7TH-LARGEST PRIVATE BANK",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 58,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "400"
+   ],
+   "say": "It grows to over four hundred offices worldwide."
+  },
+  {
+   "text": "But it hides losses. New deposits pay old ones.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_349087.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "HIDDEN LOSSES",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_13477.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "PHONEY LOANS",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     },
+     "offset": 2
+    },
+    {
+     "type": "board",
+     "bg": "images/48_bcci/pixabay_33805.mp4",
+     "items": [
+      {
+       "text": "LOSSES HIDDEN",
+       "style": "red",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "NEW DEPOSITS IN",
+       "style": "white",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "OLD DEPOSITORS PAID",
+       "style": "yellow",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_59138.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "hides losses."
+   ]
+  },
+  {
+   "text": "July 5, 1991: regulators shut it down.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_20459.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "JULY 5, 1991",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "SHUT DOWN",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/48_bcci/pixabay_166289.mp4",
+     "items": [
+      {
+       "text": "COURT: LIQUIDATE",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "OFFICES CLOSED",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "≈1 MILLION DEPOSITORS HIT",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_214855.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_21472.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "shut it down."
+   ],
+   "say": "July fifth, nineteen ninety-one: regulators shut it down."
+  },
+  {
+   "text": "Police nicknamed it the Bank of Crooks and Criminals.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_15129.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "\"BANK OF CROOKS AND CRIMINALS\"",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 50,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_51592.mp4",
+     "credit": "Footage: Pixabay",
+     "offset": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_109146.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "LOSSES: $10-17 BILLION (EST.)",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 56,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_212509.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "Crooks",
+    "Criminals."
+   ]
+  },
+  {
+   "text": "The twist? The bank itself pleaded guilty in the US.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_164603.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DEC 1991: GUILTY PLEA",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_165407.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$550M OF US ASSETS FORFEITED",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 54,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_277099.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/48_bcci/pixabay_76497.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "≈75% RECOVERED BY 2013",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "pleaded guilty"
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ]
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

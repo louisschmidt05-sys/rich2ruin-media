@@ -1,0 +1,521 @@
+{
+ "id": "50_voc_v3",
+ "style": "v3",
+ "format": "RICH TO RUIN",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "18% a year, for almost 200 years. Then: bankrupt.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/Abraham_Storck_-_Het_retourschip_Pieter_en_Paul_van_de_Amsterdamse_Kamer_van_de_.jpg",
+     "credit": "Abraham Storck, a VOC ship, c. 1700 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "≈18% A YEAR",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       },
+       {
+        "text": "THEN BANKRUPT",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 86,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_151265.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true,
+     "bw": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/VOC_ship_Phenix.jpg",
+     "credit": "The VOC ship Phenix, detail · public domain",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_30087.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DUTCH EAST INDIA COMPANY",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 54,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    }
+   ],
+   "hl": [
+    "18%",
+    "bankrupt."
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Eighteen percent a year, for almost two hundred years. Then: bankrupt."
+  },
+  {
+   "text": "1602: the Dutch East India Company is born.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/The_IJ_at_Amsterdam_with_the_former_flagship_'Gouden_Leeuw'_(Willem_van_de_Velde.jpg",
+     "credit": "Willem van de Velde II, the IJ at Amsterdam · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1602",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 96,
+        "x": 540
+       },
+       {
+        "text": "THE VOC",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 100,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_30088.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/Haven_van_Amsterdam_met_het_wachthuis,_RP-P-1884-A-8070.jpg",
+     "credit": "Amsterdam harbour, 18th-century print · public domain",
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_99964.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    }
+   ],
+   "hl": [
+    "1602:"
+   ],
+   "say": "Sixteen-oh-two: the Dutch East India Company is born."
+  },
+  {
+   "text": "The public can buy shares. 1,143 do.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_107240.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SHARES FOR THE PUBLIC",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_329349.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1,143 FIRST INVESTORS",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_105673.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/Bickerseiland_Bickers_Eÿlandt_(titel_op_object)_Verschillende_schepen_en_stadsge.jpg",
+     "credit": "Bickerseiland, Amsterdam, 18th-century print · public domain",
+     "grain": true,
+     "mode": "fit"
+    }
+   ],
+   "hl": [
+    "shares.",
+    "1,143"
+   ],
+   "say": "The public can buy shares. One thousand one hundred forty-three do."
+  },
+  {
+   "text": "Its 4,785 ships bring spices home from Asia.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/Anoniem_(schilder)_-_Het_retourschip_Popkensburg_van_de_Kamer_Middelburg_van_de_.jpg",
+     "credit": "Anonymous, the VOC ship Popkensburg · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "4,785 SHIPS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_11690.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SPICES FROM ASIA",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 76,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/De_handelsloge_van_de_VOC_in_Hougly_in_Bengalen_Rijksmuseum_SK-A-4282.jpeg",
+     "credit": "Hendrik van Schuylenburgh, VOC lodge in Bengal, 1665 · public domain",
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_21198.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/Dutch_VOC_ships_in_Chittagong_or_Arakan.jpg",
+     "credit": "VOC ships at Chittagong · public domain",
+     "grain": true,
+     "mode": "fit"
+    }
+   ],
+   "hl": [
+    "4,785 ships"
+   ],
+   "say": "Its four thousand seven hundred eighty-five ships bring spices home from Asia."
+  },
+  {
+   "text": "1780: war with Britain cuts its fleet in half.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/Dominic_Serres_-_The_Battle_of_the_Dogger_Bank,_5th_August,_1781_-_B2008.30.18_-.jpg",
+     "credit": "Dominic Serres, Battle of the Dogger Bank, 1781 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "1780: WAR WITH BRITAIN",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       },
+       {
+        "text": "FLEET HALVED",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit",
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/50_voc/pixabay_166289.mp4",
+     "items": [
+      {
+       "text": "1780: WAR",
+       "style": "white",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "FLEET CUT IN HALF",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "UP TO ƒ43M OF DAMAGE",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/Richard_Paton_(1717-1791)_-_The_Battle_of_the_Dogger_Bank,_5_August_1781_-_BHC04.jpg",
+     "credit": "Richard Paton, Battle of the Dogger Bank, 1781 · public domain",
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_1971.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "1780:",
+    "half."
+   ],
+   "say": "Seventeen eighty: war with Britain cuts its fleet in half."
+  },
+  {
+   "text": "After 1782: no more dividends. Debts pile up.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/Zeeslag_bij_Doggersbank,_1781,_RP-P-OB-85.163.jpg",
+     "credit": "Sea battle at the Dogger Bank, 1781 print · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "NO DIVIDENDS AFTER 1782",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 60,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_11186.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    },
+    {
+     "type": "board",
+     "bg": "images/50_voc/pixabay_33805.mp4",
+     "items": [
+      {
+       "text": "1602-1782: ≈18% A YEAR",
+       "style": "yellow",
+       "y": 640,
+       "at": 0.05,
+       "size": 56,
+       "x": 540
+      },
+      {
+       "text": "AFTER 1782: 0%",
+       "style": "red",
+       "y": 820,
+       "at": 0.35,
+       "size": 76,
+       "x": 540
+      },
+      {
+       "text": "1796: STATE TAKES OVER",
+       "style": "white",
+       "y": 1000,
+       "at": 0.7,
+       "size": 56,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_111280.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    }
+   ],
+   "hl": [
+    "no more dividends."
+   ],
+   "say": "After seventeen eighty-two: no more dividends. Debts pile up."
+  },
+  {
+   "text": "The twist? The Dutch state inherited its debts.",
+   "shots": [
+    {
+     "type": "full",
+     "img": "images/50_voc/Jan_Verbruggen_1766.jpg",
+     "credit": "Jan Verbruggen, VOC yacht and East Indiaman, 1766 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "DISSOLVED: 31 DEC 1799",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_8625.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    },
+    {
+     "type": "full",
+     "img": "images/50_voc/Anonymous_The_Noord-Nieuwland_in_Table_Bay,_1762.jpg",
+     "credit": "The Noord-Nieuwland in Table Bay, 1762 · public domain",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ITS DEBTS → THE STATE",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 70,
+        "x": 540
+       }
+      ]
+     },
+     "grain": true,
+     "mode": "fit"
+    },
+    {
+     "type": "full",
+     "clip": "images/50_voc/pixabay_106037.mp4",
+     "credit": "Footage: Pixabay",
+     "grain": true
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "inherited its debts."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ]
+  },
+  {
+   "text": "Follow Rich to Ruin for the next fall.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

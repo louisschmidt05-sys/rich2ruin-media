@@ -1,0 +1,527 @@
+{
+ "id": "47_iceland_v3",
+ "style": "v3",
+ "format": "THE CRASH",
+ "lead_in": 0.06,
+ "speed": 1.05,
+ "voice": "af_heart",
+ "pause": 0.25,
+ "lines": [
+  {
+   "text": "Three banks, worth 11 times their country's economy.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_91362.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BANKS = 11× GDP",
+        "style": "yellow",
+        "y": 760,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       },
+       {
+        "text": "ICELAND, 2008",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_264833.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_354820.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "3 BANKS",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_4853.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "11 times"
+   ],
+   "sfx": [
+    [
+     "slam",
+     0.05
+    ]
+   ],
+   "say": "Three banks, worth eleven times their country's economy."
+  },
+  {
+   "text": "Iceland: a tiny island with giant banks.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_255532.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "ICELAND",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 90,
+        "x": 540
+       },
+       {
+        "text": "GIANT BANKS",
+        "style": "yellow",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_47617.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_17399.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "KAUPTHING · LANDSBANKI · GLITNIR",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 44,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_264488.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "giant banks."
+   ]
+  },
+  {
+   "text": "They owed €50 billion abroad: seven times GDP.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_5433.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "€50 BILLION OWED",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_133366.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_21439.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "500,000+ FOREIGN SAVERS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 62,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_216470.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "7× GDP",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "€50 billion"
+   ],
+   "say": "They owed fifty billion euros abroad: seven times GDP."
+  },
+  {
+   "text": "September 2008: Lehman falls. Credit freezes.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_3376.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "SEPT 15, 2008",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "LEHMAN FALLS",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_147533.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_150938.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "CREDIT FREEZES",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_112643.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "hl": [
+    "Lehman",
+    "freezes."
+   ],
+   "say": "September two thousand eight: Lehman falls. Credit freezes."
+  },
+  {
+   "text": "October 7 to 9: all three banks collapse.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_281226.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "OCT 7-9, 2008",
+        "style": "white",
+        "y": 760,
+        "at": 0.1,
+        "size": 80,
+        "x": 540
+       },
+       {
+        "text": "3 BANKS GONE",
+        "style": "red",
+        "y": 890,
+        "at": 0.3,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     },
+     "flash": 0.3,
+     "dim": 0.15
+    },
+    {
+     "type": "board",
+     "bg": "images/47_iceland/pixabay_166289.mp4",
+     "items": [
+      {
+       "text": "OCT 7: LANDSBANKI",
+       "style": "red",
+       "y": 600,
+       "at": 0.05,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 720,
+       "at": 0.2,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "OCT 8: GLITNIR",
+       "style": "red",
+       "y": 840,
+       "at": 0.39999999999999997,
+       "size": 54,
+       "x": 540
+      },
+      {
+       "text": "↓",
+       "style": "yellow",
+       "y": 960,
+       "at": 0.55,
+       "size": 60,
+       "x": 540
+      },
+      {
+       "text": "OCT 9: KAUPTHING",
+       "style": "red",
+       "y": 1080,
+       "at": 0.75,
+       "size": 54,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_150945.mp4",
+     "credit": "Footage: Pixabay"
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_8594.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "big": true,
+   "big_at": 0.3,
+   "big_sfx": "crash",
+   "drop": true,
+   "hl": [
+    "collapse."
+   ],
+   "say": "October seventh to ninth: all three banks collapse."
+  },
+  {
+   "text": "The krona loses over half its value.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_110975.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "KRÓNA: -50%+",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 96,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_91260.mp4",
+     "credit": "Footage: Pixabay",
+     "offset": 2
+    },
+    {
+     "type": "board",
+     "bg": "images/47_iceland/pixabay_33805.mp4",
+     "items": [
+      {
+       "text": "STOCK MARKET VALUE",
+       "style": "white",
+       "y": 680,
+       "at": 0.05,
+       "size": 66,
+       "x": 540
+      },
+      {
+       "text": "-90%+",
+       "style": "red",
+       "y": 860,
+       "at": 0.35,
+       "size": 120,
+       "x": 540
+      }
+     ],
+     "w": 2
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_109791.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "A QUARTER OF ICELANDERS LOST SAVINGS",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 44,
+        "x": 540
+       }
+      ]
+     }
+    }
+   ],
+   "hl": [
+    "half"
+   ]
+  },
+  {
+   "text": "The twist? The first Western IMF bailout since 1976.",
+   "shots": [
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_16401.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "$2.1B IMF LOAN",
+        "style": "yellow",
+        "y": 880,
+        "at": 0.1,
+        "size": 84,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_373945.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "FIRST SINCE BRITAIN, 1976",
+        "style": "white",
+        "y": 880,
+        "at": 0.1,
+        "size": 66,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_353828.mp4",
+     "credit": "Footage: Pixabay",
+     "overlay": {
+      "type": "stickers",
+      "items": [
+       {
+        "text": "BIGGEST BANK COLLAPSE VS ECONOMY",
+        "style": "red",
+        "y": 880,
+        "at": 0.1,
+        "size": 48,
+        "x": 540
+       }
+      ]
+     }
+    },
+    {
+     "type": "full",
+     "clip": "images/47_iceland/pixabay_74183.mp4",
+     "credit": "Footage: Pixabay"
+    }
+   ],
+   "twist": true,
+   "hl": [
+    "IMF",
+    "1976."
+   ],
+   "sfx": [
+    [
+     "slam",
+     1.3
+    ]
+   ],
+   "say": "The twist? The first Western IMF bailout since nineteen seventy-six."
+  },
+  {
+   "text": "Follow Rich to Ruin for the next crash.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}
