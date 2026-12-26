@@ -1,113 +1,442 @@
 {
  "queries": [
   {
-   "q": "Palais de la Bourse Paris",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "telephone switchboard",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Paris Stock Exchange 19th century",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "fiber optic cable",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Paul Eugène Bontoux",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "telecom tower",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Bourse de Paris intérieur",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "office cubicles",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "agents de change corbeille",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "accounting spreadsheet",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Paris 1882",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "stock market crash screen",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Lyon 1880 photographie",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "courtroom gavel",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Banque de France hôtel de Toulouse",
-   "type": "image",
-   "max": 20,
-   "reel": "41_uniongenerale"
+   "q": "prison cell",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Wall Street 1830s",
-   "type": "image",
-   "max": 20,
-   "reel": "42_panic1837"
+   "q": "data center server",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "New York 1837 lithograph",
-   "type": "image",
-   "max": 20,
-   "reel": "42_panic1837"
+   "q": "calculator numbers",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Andrew Jackson portrait",
-   "type": "image",
-   "max": 20,
-   "reel": "42_panic1837"
+   "q": "shredding paper",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "Martin Van Buren portrait",
-   "type": "image",
-   "max": 20,
-   "reel": "42_panic1837"
+   "q": "telephone 1990s",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "46_worldcom"
   },
   {
-   "q": "run on bank 19th century",
-   "type": "image",
-   "max": 20,
-   "reel": "42_panic1837"
+   "q": "reykjavik",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
   },
   {
-   "q": "Bank of England Threadneedle Street 19th century",
-   "type": "image",
-   "max": 20,
-   "reel": "43_baring1890"
+   "q": "iceland town",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
   },
   {
-   "q": "Bishopsgate London 1890",
-   "type": "image",
-   "max": 20,
-   "reel": "43_baring1890"
+   "q": "iceland harbor",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
   },
   {
-   "q": "Royal Exchange London 1890",
-   "type": "image",
-   "max": 20,
-   "reel": "43_baring1890"
+   "q": "glacier collapse",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
   },
   {
-   "q": "Punch cartoon 1890 Barings",
-   "type": "image",
-   "max": 20,
-   "reel": "43_baring1890"
+   "q": "bank building facade",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
   },
   {
-   "q": "computer tape",
-   "source": "archive",
-   "max": 10,
-   "reel": "44_equityfunding",
-   "collection": "prelinger"
+   "q": "stock market red numbers",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "london city skyline",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "northern lights",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "ice cracking",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "empty office",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "protest crowd night",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "currency exchange board",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "london bank street",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "cash suitcase",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "money counting machine",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "gold bars",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "world map globe",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "closed door lock",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "passport stamp",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "luxembourg city",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "police tape",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "airport departure board",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "bank vault door",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "documents folder",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "buenos aires",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "casa rosada",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "helicopter takeoff",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "banknotes pesos",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "atm cash machine",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "queue people bank",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "pots pans",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "obelisco",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "dollar bills counting",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "street fire night",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "empty supermarket shelves",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "tango street",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "tall ship sailing",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "old ship storm",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "nutmeg spice",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "cloves spice",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "black pepper",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "amsterdam canal",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "old map",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "cannon fire",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "compass antique",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "quill writing",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "candle dark",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "sea waves ocean",
+   "source": "pixabay",
+   "max": 15,
+   "reel": "50_voc"
+  },
+  {
+   "q": "VOC ship painting",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "Oost-Indisch Huis Amsterdam",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "Batavia 17th century",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "Battle of Dogger Bank 1781",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "VOC aandeel 1606",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "Amsterdam harbour 17th century",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "East Indiaman painting",
+   "type": "image",
+   "max": 20,
+   "reel": "50_voc"
+  },
+  {
+   "q": "Cacerolazo 2001 Argentina",
+   "type": "image",
+   "max": 20,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "Plaza de Mayo 2001",
+   "type": "image",
+   "max": 20,
+   "reel": "49_argentina"
+  },
+  {
+   "q": "WorldCom",
+   "type": "image",
+   "max": 20,
+   "reel": "46_worldcom"
+  },
+  {
+   "q": "Bank of Credit and Commerce International",
+   "type": "image",
+   "max": 20,
+   "reel": "48_bcci"
+  },
+  {
+   "q": "Kaupthing",
+   "type": "image",
+   "max": 20,
+   "reel": "47_iceland"
+  },
+  {
+   "q": "Reykjavik 2008",
+   "type": "image",
+   "max": 20,
+   "reel": "47_iceland"
   }
  ]
 }
